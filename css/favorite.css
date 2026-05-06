@@ -1,0 +1,26 @@
+/* Стили для страницы "Избранное" */
+.page-title {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 800;
+    font-size: 40px;
+    margin: 40px 0 0 40px;
+    padding-bottom: 20px;
+}
+
+.favorites-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin: 40px;
+}
+
+/* Адаптив */
+@media (max-width: 1024px) {
+    .page-title {
+        margin-left: 20px;
+    }
+
+    .favorites-grid {
+        margin: 20px;
+    }
+}

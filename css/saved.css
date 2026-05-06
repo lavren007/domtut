@@ -1,0 +1,37 @@
+/* Стили для страницы "Персональная подборка" */
+.page-heading {
+    margin: 40px 40px 20px 40px;
+}
+
+.main-title {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 800;
+    font-size: clamp(28px, 5vw, 40px);
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.sub-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #555;
+}
+
+.favorites-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin: 40px;
+}
+
+/* Адаптив */
+@media (max-width: 1024px) {
+    .page-heading {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .favorites-grid {
+        margin: 20px;
+    }
+}

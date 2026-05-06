@@ -1,0 +1,240 @@
+/* Хлебные крошки и действия */
+.property-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 30px 40px 20px;
+}
+
+.title h1 {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 800;
+    font-size: clamp(28px, 5vw, 40px);
+    margin-bottom: 8px;
+}
+
+.address {
+    font-size: 18px;
+    font-weight: 600;
+    color: #555;
+}
+
+.action-icons {
+    display: flex;
+    gap: 16px;
+}
+
+.action-icons button {
+    background: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Галерея */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 20px 40px 40px;
+}
+
+.main-img {
+    flex: 2;
+    min-width: 250px;
+}
+
+.main-img img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.side-imgs {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.side-imgs img {
+    width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+    height: calc(50% - 10px);
+}
+
+.gallery-buttons {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Характеристики */
+.specs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #C0C2D7;
+}
+
+.spec-item {
+    flex: 1;
+    min-width: 100px;
+}
+
+.spec-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #727488;
+    margin-bottom: 6px;
+}
+
+.spec-value {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.features-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    margin: 30px 40px;
+}
+
+/* Две колонки: описание и цена */
+.two-columns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin: 40px;
+}
+
+.left-col {
+    flex: 2;
+    min-width: 260px;
+}
+
+.right-col {
+    flex: 1.2;
+    min-width: 300px;
+    background: white;
+    border: 1px solid #E1E1E1;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 4px 50px rgba(0, 0, 0, 0.05);
+    align-self: start;
+}
+
+.section-title {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 800;
+    font-size: 24px;
+    margin: 30px 0 20px 0;
+}
+
+.desc-placeholder {
+    background: #EEE;
+    height: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.desc-placeholder.short {
+    width: 50%;
+}
+
+.price-block {
+    margin: 20px 0;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #E5E5E5;
+    padding: 16px 0;
+}
+
+.price-label {
+    font-weight: 600;
+    color: #727488;
+}
+
+.price-value {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 800;
+    font-size: 24px;
+}
+
+.info-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 30px 0;
+}
+
+/* Карта */
+.map-container {
+    margin: 40px;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+}
+
+.map-container img {
+    width: 100%;
+    display: block;
+}
+
+/* Отзывы */
+.reviews {
+    margin: 40px;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.review-card {
+    background: #EEE;
+    border-radius: 20px;
+    height: 400px;
+}
+
+/* Адаптив */
+@media (max-width: 1024px) {
+
+    .property-header,
+    .gallery,
+    .specs,
+    .features-row,
+    .two-columns,
+    .map-container,
+    .reviews {
+        padding-left: 20px;
+        padding-right: 20px;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .side-imgs {
+        flex-direction: row;
+    }
+
+    .side-imgs img {
+        height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .gallery-buttons {
+        flex-direction: column;
+    }
+}
